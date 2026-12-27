@@ -16,8 +16,7 @@ class LibraryServiceTest {
         LibraryService service = new LibraryService();
         service.addBook("Clean Code", 2);
 
-        // Intentionally incorrect expected value for Lab 10
-        assertEquals(2, service.issueBook("Clean Code"));
+        assertEquals(1, service.issueBook("Clean Code"));
     }
 
     @Test
